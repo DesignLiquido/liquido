@@ -97,6 +97,12 @@ npm run liquido
 
 Isso deve iniciar um servidor HTTP na porta 3000. Experimente entrar em http://localhost:3000. A mensagem "Olá mundo" deve aparecer.
 
+Para rodar em produção, inicie o servidor sem o recarregamento automático. Assim o Líquido executa em um único processo Node.js:
+
+```sh
+npx liquido servidor --sem-observacao
+```
+
 ### Olá mundo em Pituguês
 
 Para usar Pituguês, defina `liquido.linguagem = 'pituguês'` no arquivo de configuração (veja a seção [Configuração](#configuração)). Crie um diretório chamado `rotas` e dentro dele um arquivo chamado `inicial.pitu`.
