@@ -1,6 +1,5 @@
 import { textSync } from 'figlet'
-import { Classe } from '@designliquido/delegua/declaracoes';
-import { pluralizar } from '@designliquido/flexoes';
+import type { Classe } from '@designliquido/delegua/declaracoes';
 import {
     blue,
     green,
@@ -14,28 +13,8 @@ import { argv, cwd, env, execPath } from 'process';
 import path from 'path';
 import fs from 'fs';
 
-import { Liquido } from './liquido';
-import {
-    copiarArquivosDeExemploParaNovoProjeto,
-    criarDiretorioAplicacao,
-    criarDiretorioSeNaoExiste,
-    detectarGerenciadorDePacotes,
-    documentar,
-    gerarRepositorioGit,
-    importarModelos,
-    inicializarBancoDeleguaEntidades,
-    inicializarBancoLincones,
-    lerMotorConfigurado,
-    obterTodosModelos,
-    validarTipoProjeto,
-    validarLinguagem,
-    validarGerenciadorDePacotes,
-    validarRepositorio
-} from './interface-linha-comando';
-import { ComandoBancoIniciarInterface, ComandoGerarInterface, ComandoNovoInterface } from './interfaces';
-import { GeradorVisoes } from './interface-linha-comando/gerar/gerador-visoes';
-import { GeradorRotas } from './interface-linha-comando/gerar/gerador-rotas';
-import { GeradorInicializacaoLincones } from './interface-linha-comando/gerar/gerador-inicializacao-lincones';
+import type { ComandoBancoIniciarInterface, ComandoGerarInterface, ComandoNovoInterface } from './interfaces';
+import type { GeradorInicializacaoLincones } from './interface-linha-comando/gerar/gerador-inicializacao-lincones';
 
 /**
 * Classe que representa o ponto de entrada da aplicação Liquido.
@@ -55,13 +34,19 @@ class LiquidoPontoEntrada {
     }
     
     async comandoDocumentar() {
-        // await encontrarControladores();
+        const { documentar } = await import('./interface-linha-comando/documentar');
         await documentar();
     }
     
     async comandoGerar(
         args: yargs.ArgumentsCamelCase<ComandoGerarInterface>
     ) {
+        const { pluralizar } = await import('@designliquido/flexoes');
+        const { criarDiretorioSeNaoExiste, importarModelos, lerMotorConfigurado, obterTodosModelos } =
+            await import('./interface-linha-comando/gerar');
+        const { criarDiretorioAplicacao } = await import('./interface-linha-comando/novo');
+        const { GeradorVisoes } = await import('./interface-linha-comando/gerar/gerador-visoes');
+        const { GeradorRotas } = await import('./interface-linha-comando/gerar/gerador-rotas');
         let nomeModelo = args.modelo;
         
         if (nomeModelo === undefined || nomeModelo.length <= 0) {
@@ -113,6 +98,9 @@ class LiquidoPontoEntrada {
         let caminhoArquivoInicializacao: string | null = null;
         
         if (motor === 'lincones') {
+            const { Liquido } = await import('./liquido');
+            const { GeradorInicializacaoLincones } =
+                await import('./interface-linha-comando/gerar/gerador-inicializacao-lincones');
             const liquido = new Liquido(process.cwd());
             await liquido.importarArquivoConfiguracao();
             const arquivoInicializacao =
@@ -155,6 +143,16 @@ class LiquidoPontoEntrada {
     async comandoNovo(
         args: yargs.ArgumentsCamelCase<ComandoNovoInterface>
     ) {
+        const {
+            copiarArquivosDeExemploParaNovoProjeto,
+            criarDiretorioAplicacao,
+            detectarGerenciadorDePacotes,
+            gerarRepositorioGit,
+            validarTipoProjeto,
+            validarLinguagem,
+            validarGerenciadorDePacotes,
+            validarRepositorio,
+        } = await import('./interface-linha-comando/novo');
         const modoInterativo = process.stdin.isTTY;
         
         let nomeProjeto = args.nome;
@@ -411,6 +409,9 @@ class LiquidoPontoEntrada {
     async comandoBancoIniciar(
         args: yargs.ArgumentsCamelCase<ComandoBancoIniciarInterface>
     ) {
+        const { Liquido } = await import('./liquido');
+        const { inicializarBancoDeleguaEntidades, inicializarBancoLincones } =
+            await import('./interface-linha-comando/banco');
         const liquido = new Liquido(process.cwd());
         await liquido.importarArquivoConfiguracao();
         
@@ -496,14 +497,16 @@ class LiquidoPontoEntrada {
         });
     }
     
-    comandoServidor() {
-        if (env.LIQUIDO_OBSERVANDO !== '1') {
+    async comandoServidor(args: yargs.ArgumentsCamelCase<{ 'sem-observacao': boolean }>) {
+        if (!args.semObservacao && env.LIQUIDO_OBSERVANDO !== '1') {
             this.iniciarServidorComObservacao();
             return;
         }
         
+        // O processo pai da observação não precisa carregar o framework nem o interpretador.
+        const { Liquido } = await import('./liquido');
         const liquido = new Liquido(process.cwd());
-        liquido.iniciar();
+        await liquido.iniciar();
     }
     
     opcoes() {
@@ -523,7 +526,13 @@ class LiquidoPontoEntrada {
         .usage('Uso: $0 <comando> [opções]')
         .help('ajuda')
         .alias('ajuda', '?')
-        .command(['*', 'servidor'], 'Serve o diretório local como uma aplicação para a internet.', {}, this.comandoServidor.bind(this))
+        .command(['*', 'servidor'], 'Serve o diretório local como uma aplicação para a internet.', {
+            'sem-observacao': {
+                type: 'boolean' as const,
+                default: false,
+                describe: 'Inicia o servidor sem recarregar automaticamente arquivos alterados.',
+            },
+        }, this.comandoServidor.bind(this))
         .command('documentar', 'Lê o projeto e gera uma documentação OpenAPI correspondente', {}, this.comandoDocumentar)
         .command('novo [nome]', 'Inicia uma nova aplicação pré-configurada para funcionar com Liquido.', {
             nome: { type: 'string' as const, default: '' },
