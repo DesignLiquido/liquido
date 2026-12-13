@@ -56,7 +56,7 @@
         }
     ],
     "peerDependencies": {
-        "@designliquido/delegua-entidades": "^0.1.0"
+        "@designliquido/delegua-entidades": "^0.1.1"
     },
     "peerDependenciesMeta": {
         "@designliquido/delegua-entidades": {
@@ -86,12 +86,12 @@
         "testes-unitarios": "yarn jest --coverage --testPathIgnorePatterns=/testes/e2e/"
     },
     "dependencies": {
-        "@designliquido/delegua-node": "^1.25.0",
-        "@designliquido/delprops": "0.5.1",
+        "@designliquido/delegua-node": "^1.26.1",
+        "@designliquido/delprops": "^0.5.2",
         "@designliquido/flexoes": "^0.1.0",
-        "@designliquido/foles": "^0.17.0",
-        "@designliquido/lincones-js": "^0.2.4",
-        "@designliquido/lincones-sqlite": "^0.4.0",
+        "@designliquido/foles": "^0.17.2",
+        "@designliquido/lincones-js": "^0.2.5",
+        "@designliquido/lincones-sqlite": "^0.4.1",
         "@designliquido/lmht-js": "^0.6.2",
         "body-parser": "^1.20.9",
         "chalk": "4.1.2",
@@ -116,7 +116,7 @@
         "yargs": "^17.7.2"
     },
     "devDependencies": {
-        "@designliquido/delegua-entidades": "^0.1.0",
+        "@designliquido/delegua-entidades": "^0.1.1",
         "@types/body-parser": "^1.19.5",
         "@types/cookie-parser": "^1.4.7",
         "@types/cors": "^2.8.17",

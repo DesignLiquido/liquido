@@ -277,40 +277,40 @@
   dependencies:
     "@jridgewell/trace-mapping" "0.3.9"
 
-"@designliquido/birl@^0.6.20":
-  version "0.6.20"
-  resolved "https://registry.yarnpkg.com/@designliquido/birl/-/birl-0.6.20.tgz#0ed670073e1c800e3dd439f6ec22c5daa99471e6"
-  integrity sha512-UBf/J0Jq+dsiYPlIMDkYR0SDrLQPh1R8x47t8VxMr4kYOexEOekY8TmyyP871NT+ZjI5AybWNKEmU9UAaNyn0A==
+"@designliquido/birl@^0.6.23":
+  version "0.6.23"
+  resolved "https://registry.yarnpkg.com/@designliquido/birl/-/birl-0.6.23.tgz#0cdc42fbe85dc7d731120320ba278ab7ed0788ce"
+  integrity sha512-XEXQdP9KUUhq6T2hnHPJuS8IORP/0+FQ2cCjGOAgQWjtDhyLKMHvo90xTIJoQ0C4NJIvwktFBggPLNXXIiAhQQ==
   dependencies:
     lodash "^4.17.21"
 
-"@designliquido/delegua-entidades@^0.1.0":
-  version "0.1.0"
-  resolved "https://registry.yarnpkg.com/@designliquido/delegua-entidades/-/delegua-entidades-0.1.0.tgz#9c53fccb016dfd678be06588c2f6be15dbaa5bf8"
-  integrity sha512-rsHK1TqNopjw28cVz2Qam0CEP22wJ1+sR2+vAvZp4tgNvH8xvc1oq+jtuEjsqdMP5m7cS8/7dez+w1/Z/0TqQA==
+"@designliquido/delegua-entidades@^0.1.1":
+  version "0.1.1"
+  resolved "https://registry.yarnpkg.com/@designliquido/delegua-entidades/-/delegua-entidades-0.1.1.tgz#b5eefa050f2a83753f57ef902d711890b7bcae4b"
+  integrity sha512-LV7dEbFJbhhoy/EOwHYGk3/7WgUiX1FAIMnR4ItFhaT1i59v8IAeMNdDiXN4G4JdKn+pyI8i5w9tN3mOprPfew==
   dependencies:
-    "@designliquido/delprops" "^0.0.1"
+    "@designliquido/delprops" "^0.5.2"
     "@designliquido/flexoes" "^0.1.0"
-    "@designliquido/lincones-js" "^0.2.3"
-    "@designliquido/lincones-sqlite" "^0.3.2"
+    "@designliquido/lincones-js" "^0.2.4"
+    "@designliquido/lincones-sqlite" "^0.4.1"
 
 "@designliquido/delegua-interface-grafica@^0.1.0":
   version "0.1.0"
   resolved "https://registry.yarnpkg.com/@designliquido/delegua-interface-grafica/-/delegua-interface-grafica-0.1.0.tgz#c52b3b1f31b049fcb4fabc0a8a24c6b33c27ac74"
   integrity sha512-AFtLTjLv/Ts4yT6YO5L/1pbgryw7Bnkg9psyJyU/cyd5qTpQK/paP4W3GIU/2wycY7Hn8EXJwux8vDssf1O8dg==
 
-"@designliquido/delegua-node@^1.25.0":
-  version "1.25.0"
-  resolved "https://registry.yarnpkg.com/@designliquido/delegua-node/-/delegua-node-1.25.0.tgz#cd4edcd1a9704ac1273548f45e9d1197b6d9535b"
-  integrity sha512-23c17Kqn6dvfidoiBvv3gj2HLxoBkfBJSIiXo2HCWGxIQkROB4z/2f7lKexDX+JTkFO4RanSZjuwkDh5Gte0VQ==
+"@designliquido/delegua-node@^1.26.1":
+  version "1.26.1"
+  resolved "https://registry.yarnpkg.com/@designliquido/delegua-node/-/delegua-node-1.26.1.tgz#571bf269acfe509de7d484d7a7fe31db1e2355de"
+  integrity sha512-vakhlWTEIfboRJbo5Tm9KhbVIyGZ2LmuEPOiX+J0zy0DWRCNJR3n36g7WxzSAecS+8EmbscylN1w+DO930RFsw==
   dependencies:
-    "@designliquido/birl" "^0.6.20"
-    "@designliquido/delegua" "^1.28.1"
+    "@designliquido/birl" "^0.6.23"
+    "@designliquido/delegua" "^1.31.1"
     "@designliquido/delegua-interface-grafica" "^0.1.0"
-    "@designliquido/mapler" "^0.7.20"
-    "@designliquido/portugol-studio" "^0.11.20"
-    "@designliquido/potigol" "^0.11.20"
-    "@designliquido/visualg" "^0.9.20"
+    "@designliquido/mapler" "^0.7.23"
+    "@designliquido/portugol-studio" "^0.11.23"
+    "@designliquido/potigol" "^0.11.24"
+    "@designliquido/visualg" "^0.9.23"
     canvas "^3.2.1"
     chalk "4.1.2"
     commander "^14.0.0"
@@ -318,45 +318,45 @@
     koffi "^3.0.2"
     node-fetch "2"
 
-"@designliquido/delegua@^1.28.1":
-  version "1.28.6"
-  resolved "https://registry.yarnpkg.com/@designliquido/delegua/-/delegua-1.28.6.tgz#73e1af7cd9eb657c392b344b2ad88d4a1608dd90"
-  integrity sha512-hDhOdRZOI2MwKLS0f7Q3STUlyOF2loxx8q8VhsnZr8ZSrF7GxsFGXufHCC2AHQfKprhTItfEqi4+SleuHS3t+Q==
+"@designliquido/delegua@^1.31.1":
+  version "1.31.1"
+  resolved "https://registry.yarnpkg.com/@designliquido/delegua/-/delegua-1.31.1.tgz#71e3c021c1fea7f3c6bd0620abb85eb0c055eb5c"
+  integrity sha512-1wQ4Nv+Qor3YegBSAGoDs9oqfIOi6wFw6VhSTtphtboPa8ctdlLuKR6flAhdp4xG5fnZuPIwUNr/iL0XQrU4Ug==
   dependencies:
     antlr4ts "^0.5.0-alpha.4"
     browser-process-hrtime "^1.0.0"
     esprima "^4.0.1"
     lodash.clonedeep "^4.5.0"
 
-"@designliquido/delprops@0.5.1":
-  version "0.5.1"
-  resolved "https://registry.yarnpkg.com/@designliquido/delprops/-/delprops-0.5.1.tgz#a7e06ba2e064102433dc2caf6e32a83b69198237"
-  integrity sha512-8yIfmkeQKVZp4OD4P5TMWMiNvphKxMtpQ5qjsXfeM6cJm8IqOqRPGb7aSW4JmO5ZIg3xrKLM6tq0z42oKza2cg==
-
-"@designliquido/delprops@^0.0.1":
-  version "0.0.1"
-  resolved "https://registry.yarnpkg.com/@designliquido/delprops/-/delprops-0.0.1.tgz#9e6108dfd67062eb1649ef4c3741424167c79dc3"
-  integrity sha512-+jOfrR3oayDuuGtCjH9ZtWxz2XhJ5DyHE+z+paiPY2xREjzqEA1NK5eBNoJ834oO9+fjvWLltE45yovx291h8A==
+"@designliquido/delprops@^0.5.2":
+  version "0.5.2"
+  resolved "https://registry.yarnpkg.com/@designliquido/delprops/-/delprops-0.5.2.tgz#1463580dcb463aa934d3fad388379ab28f55b9cd"
+  integrity sha512-GWV3C+l6TdON5fl8JtHQiyHZLXe3dw10FTjm/WS2RKeOiZAaEKFTnrO4lRX3RUam6+w+vxWecK2xYH4ecDAGpg==
 
 "@designliquido/flexoes@^0.1.0":
   version "0.1.0"
   resolved "https://registry.yarnpkg.com/@designliquido/flexoes/-/flexoes-0.1.0.tgz#59bc4c872f49f51ceca9fa4b8554697b82065000"
   integrity sha512-5CpBpoeU4UgfwAV08pxJrJt5qljPqNQQdEU0DXkOsYcmDi0JcIBRjS/308stDuhsxuYH0AyeKn2wge+McynnoA==
 
-"@designliquido/foles@^0.17.0":
-  version "0.17.1"
-  resolved "https://registry.yarnpkg.com/@designliquido/foles/-/foles-0.17.1.tgz#80d84b7cd6a9bd4a0ca9f10182d4211ee87043da"
-  integrity sha512-rKVzdvd49bwq3xul3L7FzAP1YAytBmu052uo1kwYfTi1dkihCVX0R5sC6pzxJp8wnV9ss+NKTgX8EMs//tdvcQ==
+"@designliquido/foles@^0.17.2":
+  version "0.17.2"
+  resolved "https://registry.yarnpkg.com/@designliquido/foles/-/foles-0.17.2.tgz#385e09a3b12a15482179c7116ecbc1164ae3e41c"
+  integrity sha512-XiaZ2NixYLFRug+9udCDWcrkQc8UO9z6HTZZIG2EDrCPBUqo81NOiWEQ0vhhiHcoqeLO7S7/PZwKyaYec8ZFkg==
   dependencies:
     commander "^15.0.0"
     vlq "^2.0.4"
 
-"@designliquido/lincones-js@^0.2.3", "@designliquido/lincones-js@^0.2.4":
+"@designliquido/lincones-js@^0.2.4":
   version "0.2.4"
   resolved "https://registry.yarnpkg.com/@designliquido/lincones-js/-/lincones-js-0.2.4.tgz#4dcf25a274a11d244f02a06d0d297735a096bd0a"
   integrity sha512-CCNIUPKCco2jhbcLGelhsxG3Co2oJd28lE1D6Se/6QI6H6rzlhkDx6o4Ft6A/1wnYrC1XEjnKzDBdjcZ5LDvAw==
 
-"@designliquido/lincones-sqlite@^0.3.2", "@designliquido/lincones-sqlite@^0.4.0":
+"@designliquido/lincones-js@^0.2.5":
+  version "0.2.5"
+  resolved "https://registry.yarnpkg.com/@designliquido/lincones-js/-/lincones-js-0.2.5.tgz#add249bebb17702d8bfaa8dcd75d94745a15e448"
+  integrity sha512-R/DapWYUK2Fv/xT8FLvsGnKgoPG7N8hm9DW2FukKiATLMTgKBDHAUoPzLITUesIpgCy948UIHJ6NxZ1tVZ/4Hw==
+
+"@designliquido/lincones-sqlite@^0.4.0", "@designliquido/lincones-sqlite@^0.4.1":
   version "0.4.0"
   resolved "https://registry.yarnpkg.com/@designliquido/lincones-sqlite/-/lincones-sqlite-0.4.0.tgz#b8d1559e1aa9bef18ebea37800c1e30400012847"
   integrity sha512-DgdTAifZlGzS/iO07U3tX7xpeAXrXAhxBJ8K6VAp8boLsY6P/U97VyqobtjcvS5drQaigg6Jn/rSM1JDoFMKXQ==
@@ -371,34 +371,34 @@
     jsdom "^21.1.1"
     xslt-processor "^5.0.3"
 
-"@designliquido/mapler@^0.7.20":
-  version "0.7.20"
-  resolved "https://registry.yarnpkg.com/@designliquido/mapler/-/mapler-0.7.20.tgz#1b0187ab7c0099b6268bec0ac9eb2a6803af2002"
-  integrity sha512-E5jjmGIgDxkYyoWHbFclbl7WeRzNaxH2qfymZYrOkji+koqkCjaVP42EO/WygQ1Zyt5xAWl+Xtb14tYzyI3mbw==
+"@designliquido/mapler@^0.7.23":
+  version "0.7.23"
+  resolved "https://registry.yarnpkg.com/@designliquido/mapler/-/mapler-0.7.23.tgz#1b6684b54502b8ab5fd4ce96a3fc69e0a90d7a54"
+  integrity sha512-e8tj72KWIsJ5CgG49nBJkYNTF7zYmBfzCbq0EswBMVKKNkp0p7YhWp5uJ4xO4oFc2LyT0gzaKqRUIqWKSx4r7A==
   dependencies:
     lodash "^4.17.21"
     node-fetch "2"
 
-"@designliquido/portugol-studio@^0.11.20":
-  version "0.11.20"
-  resolved "https://registry.yarnpkg.com/@designliquido/portugol-studio/-/portugol-studio-0.11.20.tgz#9f35d1f4780828e2d9cbac1a5a6c27364737e326"
-  integrity sha512-pJToEtgIj7SUM7AKlGVSbH8/fiaHHYlDqpErKTT5o4NgtEu2t2Ase84JGwBjWfc6etTZgmU26RkWRZlwwUhQ4w==
+"@designliquido/portugol-studio@^0.11.23":
+  version "0.11.23"
+  resolved "https://registry.yarnpkg.com/@designliquido/portugol-studio/-/portugol-studio-0.11.23.tgz#81a1ad5da7c921e69912916c90ccfcc3952856ab"
+  integrity sha512-B7Ki8AQtPYKDjso7v0x/Qw0WVApz2ygVvXuv+VgGUseMZc/LKEyl6SxX/aXmiu3MNDU9vFvuZS0ETcYDrRdtoA==
   dependencies:
     lodash "^4.17.21"
     node-fetch "2"
     xml2js "^0.6.2"
 
-"@designliquido/potigol@^0.11.20":
-  version "0.11.20"
-  resolved "https://registry.yarnpkg.com/@designliquido/potigol/-/potigol-0.11.20.tgz#d917e6feacf2ad09dd2ce69281697d0a3c556dd1"
-  integrity sha512-zvzwXtFLjcjz9iWJlBCs7kXon7ipgbpQYUalCD8NBxkPizYbdEHFx63NBacRXPtK2/b2KtUWCrUzFp5uCdnNuA==
+"@designliquido/potigol@^0.11.24":
+  version "0.11.24"
+  resolved "https://registry.yarnpkg.com/@designliquido/potigol/-/potigol-0.11.24.tgz#82292c6ee612d87bf67763d97ac9223e6f926230"
+  integrity sha512-1E3a7FX4dvS4d3FeHq4BGjQWI5IiU6QzA0Ff0f7H93j570xHBh4PiDdN4cLbNYhJkmd6YQjJ0rtzwViRvk/Sbw==
   dependencies:
     lodash "^4.17.21"
 
-"@designliquido/visualg@^0.9.20":
-  version "0.9.20"
-  resolved "https://registry.yarnpkg.com/@designliquido/visualg/-/visualg-0.9.20.tgz#ceb863348a19af63bae3aaa8ba13642f7c1eb4b5"
-  integrity sha512-EwfXMQQYXFEh+YTPgQdg8/7CpivXrVlkXWujX+GaZxlpB7RAWyYtcyfw9YrFsbxryx7TXBGcDrK9BSO6SDUvNw==
+"@designliquido/visualg@^0.9.23":
+  version "0.9.23"
+  resolved "https://registry.yarnpkg.com/@designliquido/visualg/-/visualg-0.9.23.tgz#9b8ff7998d2c6ed60f698dd224b5059266f88d52"
+  integrity sha512-gYDuntRg/pETalnAJ+saOn3TVtgbdChKTE+clm/3U5Eq1Oztq4GmbwIMQlvFHuA8+P8niX13TRHVheD6oLAeLA==
   dependencies:
     lodash "^4.17.21"
 
